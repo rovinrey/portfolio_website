@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Rovin Rey is a full stack developer creating responsive and polished web experiences."
+    />
+    <title>Rovin Rey | Portfolio</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="top-nav" aria-label="Primary navigation">
+        <div class="nav-container">
+          <a href="#home" class="logo" aria-label="Rovin Rey home">
+            <span class="logo-mark">RR</span>
+            <span>Rovin Rey</span>
+          </a>
+
+          <input type="checkbox" id="nav-toggle" class="nav-toggle" hidden />
+          <label for="nav-toggle" class="nav-toggle-label" aria-label="Toggle navigation">
+            <span></span>
+          </label>
+
+          <ul class="nav-menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="section hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Full Stack Developer</p>
+          <h1>Hi, I’m Rovin Rey.</h1>
+          <p class="lead">
+            I build responsive websites and practical digital products with clean code,
+            thoughtful design, and a focus on user experience.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">See Projects</a>
+            <a class="btn btn-secondary" href="#contact">Contact Me</a>
+          </div>
+
+          <ul class="hero-highlights">
+            <li>Responsive Design</li>
+            <li>Modern HTML &amp; CSS</li>
+            <li>Vanilla JavaScript</li>
+          </ul>
+        </div>
+
+        <div class="hero-card">
+          <img src="assets/images/Adobe Express - file.png" alt="Portrait of Rovin Rey" />
+          <div class="hero-card__body">
+            <h2>Available for freelance work</h2>
+            <p>Open to web development, portfolio refreshes, and front-end improvements.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">About</p>
+          <h2>Building thoughtful web experiences.</h2>
+          <p>
+            I am a recent graduate from the Computer Communication Development Institute,
+            focused on writing maintainable code and delivering user-friendly interfaces.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="about-card">
+            <h3>Who I am</h3>
+            <p>
+              I enjoy turning ideas into functional websites that feel polished, fast,
+              and easy to use.
+            </p>
+          </article>
+
+          <article class="about-card">
+            <h3>What I focus on</h3>
+            <p>
+              My work combines responsive layouts, straightforward development, and a
+              strong attention to detail.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Projects</p>
+          <h2>Selected work</h2>
+          <p>A few examples of the kind of polished, practical web work I create.</p>
+        </div>
+
+        <div class="project-grid" id="project-grid"></div>
+      </section>
+
+      <section id="skills" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Skills</p>
+          <h2>Tools and technologies</h2>
+          <p>I work comfortably with the essentials that power modern websites.</p>
+        </div>
+
+        <div class="skills-list" aria-label="Skills list">
+          <span>HTML5</span>
+          <span>CSS3</span>
+          <span>JavaScript</span>
+          <span>Responsive Design</span>
+          <span>Accessibility</span>
+          <span>Git &amp; GitHub</span>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s build something useful together.</h2>
+          <p>Whether you need a portfolio, landing page, or front-end refresh, I’d love to help.</p>
+        </div>
+
+        <div class="contact-card">
+          <p>Reach out if you want a clean, professional website that is built to last.</p>
+          <div class="btn-group">
+            <a class="btn btn-primary" href="mailto:hello@rovinrey.com">Email Me</a>
+            <a class="btn btn-secondary" href="https://github.com/" target="_blank" rel="noreferrer">View GitHub</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span id="year"></span> Rovin Rey. Built with clean HTML, CSS, and JavaScript.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
+
